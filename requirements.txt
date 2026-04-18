@@ -1,0 +1,3 @@
+# No external dependencies currently required for connect_bluestacks.py
+# If you plan to use pure-python-adb in the future, uncomment the line below:
+# pure-python-adb
