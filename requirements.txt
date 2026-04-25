@@ -1,0 +1,8 @@
+opencv-python
+pure-python-adb
+numpy
+Pillow
+pytest
+pytesseract
+pyautogui
+pywin32
